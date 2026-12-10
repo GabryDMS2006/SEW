@@ -17,6 +17,10 @@
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" type="image/jpg" href="multimedia/iconoWeb.jpg" />
 
+    <script src="js/formulario.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    
 </head>
 
 <body>
@@ -26,19 +30,35 @@
         <h1>
             LaVuelta2026
         </h1>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
         <nav>
 
-            <a href="index.html" title="Página iincial de la web">Inicio</a>
+            <a href="index.html" title="Página inicial de la web">Inicio</a>
             <a href="ciclista.html" title="Muestra información sobre un ciclista concreto">Ciclista</a>
             <a href="equipo.html" title="Muestra información sobre un equipo completo">Equipo</a>
             <a href="etapa.html" title="Muestra información sobre una etapa concreta">Etapa</a>
             <a href="meteorologia.html" title="Información sobre el clima">Meteorología</a>
-            <a href="clasificaciones.html" title="Muestra las clasificaciones">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Muestra las clasificaciones">Clasificaciones</a>
             <a href="juegos.html" title="Muestra los juegos" aria-current="page">Juegos</a>
             <a href="ayuda.html" title="Muestra el panel de ayuda al usuario para un mayor entendimiento">Ayuda</a>
 
         </nav>
     </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" width="16" height="16" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceso a la administracion">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
     <nav>
         <ol>
@@ -65,7 +85,7 @@
 
             <fieldset>
 
-                <legend>ETAPA 5 - FALSE. COSTA DAURADA - ROQUETES. TERRES DE L'EBRE</legend>
+                <legend>ETAPA 5 - FALSET. COSTA DAURADA - ROQUETES. TERRES DE L'EBRE</legend>
 
                 <label for="numEtapa">Número de la etapa:</label>
                 <input id="numEtapa" name="numEtapa" type="number" min="1" max="21" required />
@@ -75,14 +95,56 @@
 
                 <label for="ciudadInicio">Lugar de salida:</label>
                 <select id="ciudadInicio" name="ciudadInicio" required>
+
                     <option value="" disabled selected>Selecciona una opción</option>
-                    <!-- tus mismas opciones -->
+                    <option value="Mónaco">Mónaco</option>
+                    <option value="Gruissan-Aude">Gruissan-Aude</option>
+                    <option value="Andorra La Vella">Andorra La Vella</option>
+                    <option value="Falset-Costa Daurada">Falset-Costa Daurada</option>
+                    <option value="Alcosebre">Alcosebre</option>
+                    <option value="Vall D'Alba">Vall D'Alba</option>
+                    <option value="Puçol">Puçol</option>
+                    <option value="La Vila Joiosa-Villajoyosa">La Vila Joiosa-Villajoyosa</option>
+                    <option value="Alcaraz">Alcaraz</option>
+                    <option value="Cartagena">Cartagena</option>
+                    <option value="Vera">Vera</option>
+                    <option value="Almuñécar">Almuñécar</option>
+                    <option value="Jaén">Jaén</option>
+                    <option value="Palma del Río">Palma del Río</option>
+                    <option value="Cortegana">Cortegana</option>
+                    <option value="Dos Hermanas">Dos Hermanas</option>
+                    <option value="El Puerto de Santa María">El Puerto de Santa María</option>
+                    <option value="Vélez-Málaga">Vélez-Málaga</option>
+                    <option value="La Calahorra">La Calahorra</option>
+                    <option value="Carrefour Granada">Carrefour Granada</option>
+
                 </select>
 
                 <label for="ciudadFin">Lugar de llegada:</label>
                 <select id="ciudadFin" name="ciudadFin" required>
-                    <option value="" disabled selected>Selecciona una opción</option>
-                    <!-- tus mismas opciones -->
+
+                    <option value="Mónaco">Mónaco</option>
+                    <option value="Manosque">Manosque</option>
+                    <option value="Font Romeu">Font Romeu</option>
+                    <option value="Andorra La Vella">Andorra La Vella</option>
+                    <option value="Roquetes. Terres De L'Ebre">Roquetes. Terres De L'Ebre</option>
+                    <option value="Castelló">Castelló</option>
+                    <option value="Aramón Valdelinares">Aramón Valdelinares</option>
+                    <option value="Xeraco">Xeraco</option>
+                    <option value="Alto de Aitana-Costa Blanca">Alto de Aitana-Costa Blanca</option>
+                    <option value="Elche de la Sierra">Elche de la Sierra</option>
+                    <option value="Lorca">Lorca</option>
+                    <option value="Calar Alto">Calar Alto</option>
+                    <option value="Loja">Loja</option>
+                    <option value="Sierra de la Pandera">Sierra de la Pandera</option>
+                    <option value="Córdoba">Córdoba</option>
+                    <option value="La Rábida-Palos de la Frontera">La Rábida-Palos de la Frontera</option>
+                    <option value="Sevilla">Sevilla</option>
+                    <option value="Jerez de la Frontera">Jerez de la Frontera</option>
+                    <option value="Peñas Blancas-Estepona">Peñas Blancas-Estepona</option>
+                    <option value="Collado del Alguacil">Collado del Alguacil</option>
+                    <option value="Granada">Granada</option>
+
                 </select>
 
                 <fieldset>
@@ -136,7 +198,7 @@
                 <input id="desnivel" name="desnivel" type="number" min="0" step="1" required />
 
                 <label for="descripcion">Describe brevemente la etapa:</label>
-                <textarea id="descripcion" name="descripciones" maxlength="1000"></textarea>
+                <textarea id="descripcion" name="descripcion" maxlength="1000"></textarea>
 
                 <label for="nombreCliente">Introduzca su nombre:</label>
                 <input id="nombreCliente" name="nombreCliente" type="text" required />

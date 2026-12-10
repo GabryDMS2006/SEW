@@ -17,6 +17,9 @@
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" type="image/jpg" href="multimedia/iconoWeb.jpg" />
 
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    
 </head>
 
 <body>
@@ -29,6 +32,8 @@
             </a>
         </h1>
 
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
         <nav>
 
             <a href="index.html" title="Página inicial de la web">Inicio</a>
@@ -36,7 +41,7 @@
             <a href="equipo.html" title="Muestra información sobre un equipo completo">Equipo</a>
             <a href="etapa.html" title="Muestra información sobre una etapa concreta">Etapa</a>
             <a href="meteorologia.html" title="Información sobre el clima">Meteorología</a>
-            <a href="clasificaciones.html" title="Muestra las clasificaciones">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Muestra las clasificaciones">Clasificaciones</a>
             <a href="juegos.html" title="Muestra los juegos">Juegos</a>
             <a href="ayuda.html" title="Muestra el panel de ayuda al usuario para un mayor entendimiento"
                 aria-current="page">Ayuda</a>
@@ -44,6 +49,19 @@
         </nav>
 
     </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" width="16" height="16" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceso a la administracion">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
     <nav aria-label="migas">
 
@@ -86,8 +104,9 @@
 
             <h3>Equipo</h3>
 
-            <p> Esta página presenta el equipo ciclista mediante tarjetas individaules
-                que incluyen información general de sus correderos. La alineación contiene
+            <p> Esta página muestra la información más relevante del equipo de ciclista Francesco Busatto.
+                También presenta el equipo ciclista mediante tarjetas individaules
+                que incluyen información general de sus corredores. La alineación contiene
                 un total de ocho tarjetas de ciclistas que contienen los datos básicos de los
                 mismos.
             </p>
@@ -108,8 +127,8 @@
 
             <h3>Meteorología</h3>
 
-            <p> Está página está destinada a nistrar información metereológica relacionada
-                con La Vuelta Ciclista a España 2026.
+            <p> Está página está destinada a mostrar información sobre la ciudad en la que se inicia
+                la Etapa cinco de la Vuelta 2026 : Falset Costa Daurada.
             </p>
 
         </section>
@@ -140,6 +159,17 @@
             <p>
                 Esta opción le permitirá resolver las dudas sobre las páginas que
                 se encuentran a su disposición.
+            </p>
+
+        </section>
+
+         <section>
+
+            <h3>Admin</h3>
+
+            <p>Esta página es la zona privada de administración. Requiere iniciar sesión y
+                permite crear, inicializar y borrar la base de datos, cargar los datos de
+                etapas, equipos, corredores y abandonos, y obtener las clasificaciones.
             </p>
 
         </section>

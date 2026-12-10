@@ -17,6 +17,9 @@
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" type="image/jpg" href="multimedia/iconoWeb.jpg" />
 
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    
 </head>
 
 <body>
@@ -26,6 +29,9 @@
         <h1>
             LaVuelta2026
         </h1>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
         <nav>
 
             <a href="index.html" title="Página inicial de la web">Inicio</a>
@@ -34,12 +40,25 @@
             <a href="equipo.html" title="Muestra información sobre un equipo completo">Equipo</a>
             <a href="etapa.html" title="Muestra información sobre una etapa concreta">Etapa</a>
             <a href="meteorologia.html" title="Información sobre el clima">Meteorología</a>
-            <a href="clasificaciones.html" title="Muestra las clasificaciones">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Muestra las clasificaciones">Clasificaciones</a>
             <a href="juegos.html" title="Muestra los juegos">Juegos</a>
             <a href="ayuda.html" title="Muestra el panel de ayuda al usuario para un mayor entendimiento">Ayuda</a>
 
         </nav>
     </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" width="16" height="16" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceso a la administracion">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
     <nav>
         <ol>
@@ -109,9 +128,7 @@
             <table>
 
                 <caption>Resumen de Francesco Busatto en la temporada 2025</caption>
-
                 <thead>
-
                     <tr>
                         <th id="datos" scope="col">Nombre del dato</th>
                         <th id="resultados" scope="col">Resultado</th>
@@ -186,13 +203,13 @@
 
             <h3>Multimedia</h3>
 
-            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/APT/alpecin-premier-tech">Alpecin-Premier Tech</a> en la
-                Vuelta Ciclista a España 2026</p>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/APT/alpecin-premier-tech">Alpecin-Premier Tech</a> 
+                en  laVuelta Ciclista a España 2026</p>
 
-            <video controls poster="multimedia/Alpecin-PremierTech-poster.png" width="320"> <!--426-->
+            <video controls poster="multimedia/Alpecin-Premier_Tech-poster.png" width="320"> <!--426-->
 
-                <source src="multimedia/Alpecin-PremierTech_Presentation.webm" type="video/webm">
-                <source src="multimedia/Alpecin-PremierTech_Presentation.mp4" type="video/mp4">
+                <source src="multimedia/Alpecin-Premier_Tech_Presentation.webm" type="video/webm">
+                <source src="multimedia/Alpecin-Premier_Tech_Presentation.mp4" type="video/mp4">
                 Tu navegador no puede reproducir este vídeo
 
             </video>

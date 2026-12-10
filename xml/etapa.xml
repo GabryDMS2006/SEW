@@ -25,7 +25,7 @@
     <fotos>
 
         <foto>../multimedia/ciclistas.jpg</foto>
-        <foto> ../multimedia/imagenGandaor.jpg </foto>
+        <foto>../multimedia/imagenGanador.jpg</foto>
 
     </fotos>
 
@@ -39,7 +39,7 @@
     <sonidos>
 
         <sonido>../multimedia/Etapa5_Podcast.mp3</sonido>
-        <sonido>../multimedia/LaRuta2026_Etapa5.mp3</sonido>
+        <sonido>../multimedia/LaVuelta2026_Etapa5.mp3</sonido>
 
     </sonidos>
 

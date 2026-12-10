@@ -82,28 +82,26 @@ h1 a {
 nav a[aria-current="page"] {
     
     font-weight: bold;
-    color: #042350;
-    background-color: #ffffff;
-}
-
-/* Especificidad 003 */
-
-header + nav > ol {
-
-    list-style: none;  
-    font-size: 0.85em;
+    color: var(--color-principal);
+    background-color: var(--color-blanco);
 }
 
 /* Especificidad 004 */
 
-header + nav > ol > li {
-    display: inline; 
+div:has(search) + nav > ol {
+    list-style: none;
+    font-size: 0.85em;
 }
 
-/* Especificidad 014 */
+/* Especificidad 005 */
 
-header + nav > ol > li:last-child {
-    
+div:has(search) + nav > ol > li {
+    display: inline;
+}
+
+/* Especificidad 015 */
+
+div:has(search) + nav > ol > li:last-child {
     font-weight: bold;
 }
 
@@ -123,5 +121,9 @@ th, td {
 /*Especificidad: 011*/
 th[scope="col"] {
     background-color: var(--color-principal);
-    color: var(--color-secundario);
+    color:var(--color-blanco);
+}
+
+input[type="search"] {
+    border: none;
 }
