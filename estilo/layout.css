@@ -295,6 +295,17 @@ main > section > div {
         max-width: 100%;
         overflow-x: auto;
     }
+
+    main, section, article {
+    min-width: 0;
+    max-width: 100%;
+}
+input[type="file"] {
+    max-width: 100%;
+}
+html, body {
+    overflow-x: hidden;
+}
 }
 
 /*Especificidad: 001*/
