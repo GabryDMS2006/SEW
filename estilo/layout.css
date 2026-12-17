@@ -306,6 +306,12 @@ input[type="file"] {
 html, body {
     overflow-x: hidden;
 }
+
+a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
 }
 
 /*Especificidad: 001*/
